@@ -1,0 +1,14 @@
+﻿# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Banco de dados local
+*.db
+*.db-shm
+*.db-wal
+
+# Outros
+*.log

@@ -1,0 +1,78 @@
+@PetApi_HostAddress = https://localhost:7166
+
+### Listar todos os pets
+GET {{PetApi_HostAddress}}/Pets
+Accept: application/json
+
+### Criar Barto
+POST {{PetApi_HostAddress}}/Pets
+Content-Type: application/json
+
+{
+  "nome": "Barto",
+  "especie": "Cachorro",
+  "idade": 15,
+  "dono": "Natalí"
+}
+
+### Criar Kikiki
+POST {{PetApi_HostAddress}}/Pets
+Content-Type: application/json
+
+{
+  "nome": "Kikiki",
+  "especie": "Cachorro",
+  "idade": 4,
+  "dono": "Natalí"
+}
+
+### Criar Ferdinando
+POST {{PetApi_HostAddress}}/Pets
+Content-Type: application/json
+
+{
+  "nome": "Ferdinando",
+  "especie": "Gato",
+  "idade": 1,
+  "dono": "Natalí"
+}
+
+### Criar Fenix
+POST {{PetApi_HostAddress}}/Pets
+Content-Type: application/json
+
+{
+  "nome": "Fenix",
+  "especie": "Gato",
+  "idade": 1,
+  "dono": "Natalí"
+}
+
+### Criar José
+POST {{PetApi_HostAddress}}/Pets
+Content-Type: application/json
+
+{
+  "nome": "José",
+  "especie": "Cachorro",
+  "idade": 1,
+  "dono": "Natalí"
+}
+
+### Buscar pet por id (Barto - id 1)
+GET {{PetApi_HostAddress}}/Pets/1
+Accept: application/json
+
+### Atualizar pet 2 (Kikiki vira Kika)
+PUT {{PetApi_HostAddress}}/Pets/2
+Content-Type: application/json
+
+{
+  "nome": "Kika",
+  "especie": "Cachorro",
+  "idade": 5,
+  "dono": "Natalí"
+}
+
+### Deletar pet 5 (José)
+DELETE {{PetApi_HostAddress}}/Pets/5
